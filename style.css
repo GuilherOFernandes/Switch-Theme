@@ -1,0 +1,77 @@
+:root {
+  --dark: #292c35;
+  --light: #f1f1f1;
+  --label: #111;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+.switch {
+  position: relative;
+  width: 235px;
+  height: 102px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  align-items: center;
+  background-color: var(--label);
+  width: 235px;
+  height: 102px;
+  border-radius: 40px;
+}
+
+.thumb {
+  position: absolute;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background-color: var(--light);
+  top: 8px;
+  left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.sun-icon {
+  width: 94px;
+  height: 94px;
+}
+
+.moon-icon {
+  width: 94px;
+  height: 94px;
+}
+
+.switch input:checked + .slider .thumb {
+    transform: translateX(133px);
+}
+
+.dark-mode {
+  background-color: var(--dark);
+}
